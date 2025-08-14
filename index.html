@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title >Golden State Warriors Website</title>
+        <link rel="icon" type="image/png" href="imagenes/Golden-State-Warriors-logo-1.png"/>
+        <link rel="stylesheet" href="css.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Gabriel Pino">
+        
+    </head>
+    <body>
+        <header>
+            <!--mi primer comentario en html-->
+            <h1>Golden State Warriors Website</h1>
+            <h2>Bienvenidos a la pagina oficial del equipo Golden State Warriors de la NBA</h2>
+            <a class="enlaces"
+            href="https://www.nba.com/" target="_blank" 
+            rel="noreferrer"
+            >Pagina oficial de la NBA </a>
+            <a class="enlaces" target="_blank" id="galeria-de-imagenes">Galeria de imagenes</a>
+            <!--Quiero hacer una galeria de imagenes con animaciones y esas cosas -->
+
+        </header>
+        <hr>
+
+        <article id="info">
+            <h3 class="titulos_secundarios">Informacion : </h3>
+            <p>Es un equipo que pertenece a la NBA , en los ultimos 10 años han conseguido 4 campeonatos de la NBA , juegan en la division del oeste y su  jugador estrella es Stephen Curry . Estan ubicados en el estadio Chase Center de la ciudad de San Francisco , California. </p>
+
+            <p>Los Warriors son reconocidos por haber revolucionado el baloncesto moderno con su estilo de juego de ritmo rápido y su énfasis en el tiro de tres puntos, liderado por Stephen Curry, considerado uno de los mejores tiradores de todos los tiempos. La era dorada del equipo se ha mantenido en gran parte gracias a la base de jugadores como Curry, Klay Thompson y Draymond Green, quienes, bajo la dirección del entrenador Steve Kerr, han demostrado una notable resiliencia y capacidad para competir al más alto nivel a lo largo de los años</p>
+        </article>
+        <hr>
+
+        
+        <h3 class="titulos_secundarios">Jugadores :</h3>
+        <article id="jugadores">
+            
+            <ol id="lista-jugadores" >
+                <li class="jugador" >Stephen Curry ⭐</li>
+                <li class="jugador" >Buddy Hield</li>
+                <li class="jugador" >Jimmy Butler</li>
+                <li class="jugador" >Brandin Podziemski</li>
+                <li class="jugador" >Draymond Green</li>
+
+            </ol>
+                
+            <img  
+                title="Los jugadores Green , Curry y Butler"
+                src="imagenes/117992431.jpg"/>
+          
+        </article>
+        <hr>
+
+        <form>
+            <h3>Quieres pertenecer a este equipo?</h3>
+            <p><strong>Llena este formulario con tu informacion y nosotros te contactaremos</strong></p>
+
+            <label for="nombre">Nombre Completo</label>
+            <input  id="nombre" type="text" placeholder="Tu nombre aqui" name="nombre" required class="form_input">
+
+            <label for="correo-electronico">Correo Electronico</label>
+            <input id="correo-electronico" type="email" placeholder="ejemplo@gmail.com" name="correo" required class="form_input">
+
+            <label for="fecha-de-nacimiento">Fecha de nacimiento</label>
+            <input id="fecha-de-nacimiento" type="date" required class="form_input">
+
+            <label for="question">¿Por que quieres estar en en el equipo?</label>
+            <textarea id="question" placeholder="Deja tu mensaje......."></textarea>
+
+            <div class="submit_form">
+                <input type="submit" value="Enviar">
+            </div>
+            
+
+        </form>
+        <hr>
+        
+        <footer>
+            <p>Pagina creada con fines educativos</p>
+            <p><small>Hecha el 16 de junio de 2025</small></p>
+            <p>Owner : Gabriel Pino</p>
+            <a id="enlances" href="https://github.com/DevGabrx">Github : DevGabrx</a>
+            
+        </footer>
+    </body>
+</html>
